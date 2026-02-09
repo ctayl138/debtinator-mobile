@@ -47,8 +47,8 @@
     "@expo/config-plugins": "~9.0.17"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.0",
-    "@playwright/test": "^1.49.0",
+    "@babel/core": "^7.29.0",
+    "@playwright/test": "^1.58.2",
     "@testing-library/react-native": "^12.4.3",
     "@types/jest": "^29.5.12",
     "@types/react": "~18.3.12",
